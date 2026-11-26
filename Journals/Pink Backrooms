@@ -1,0 +1,39 @@
+Protorype 03
+For this prototype I was inspired by the Backrooms movie. What I liked about it is that it's more of a psychological movie than a typical horror 
+one. It's less about something jumping out at you and more about the feeling of being stuck in a place that seems familiar but isn't quite right.
+That made me think about using the same idea to reflect on my current state and the different states I've been through. 
+A space can say a lot about how a person is doing, so I thought it would make sense to build one.
+
+At first I wanted it to be simple. I thought I would make a room, put a few objects in it and let the player walk around.
+But I guess when you start a project that's this personal, you really start looking at the details. Every object started to matter,
+because I knew why it was there and what it meant to me, and I wanted it to feel as close to the real thing as possible.
+
+The game is basically a depression room. I based it on my old room, and it has different things I was really obsessed with before,
+along with the bad habits that slowly turned into a sickness I developed. I don't want to get into it too much, but I think the room speaks
+for itself. The mess, the objects, the way everything is placed kind of tells the story without me having to explain it.
+I like that the player can just walk around and pick up on things at their own pace, or not notice them at all.
+
+Even though the subject is heavy, it was actually fun to make. The hardest part at first was the 3D elements. 
+The clothes piles especially gave me a hard time. They kept looking fake, like they were floating above the floor or clipping through the bed.
+Part of the problem was that the models I used had their pivot points in weird places, so every time I rotated or scaled them they would shift and
+I'd have to fix their position again. I also had issues with the colliders. Using box colliders made the player bump into invisible corners around 
+the piles, but switching to mesh colliders made things heavier and sometimes the player would get stuck on them.
+Where the clothes touched the floor I also got some flickering, which I found out is called z-fighting, 
+when two surfaces are at the exact same height and Unity can't decide which one to show.
+I had to keep nudging things a tiny bit up or down until it looked flush and normal, like real clothes that had just been thrown there and left for
+days. Small details like that took way longer than I expected, but they make a big difference. A room that's too clean or too perfect doesn't 
+feel lived in, and the whole point was for it to feel lived in.
+
+The affirmation voices were also a bit tricky. I wanted them to be in the room with you, almost like thoughts you can hear. 
+I had to do a lot of research to figure out how to get them working and sounding the way I wanted. At first the audio just played flat, 
+like it was coming from everywhere at once, until I learned about the spatial blend setting on the Audio Source, which makes the sound 3D so 
+it gets louder or quieter depending on where you are in the room. Then I had to play with the rolloff and the min and max distance,
+because either the voices cut off too suddenly or you could hear them from way too far. I also didn't want them to loop the same line over and 
+over because that got annoying really fast, so I had to figure out how to randomize which affirmation plays and add a bit of delay between them.
+I think they add a lot to the atmosphere, because affirmations are supposed to be comforting, but in a room like this they feel a bit off,
+like something you keep telling yourself even when it doesn't really match what's around you.
+
+Overall I'm really happy with how it turned out. What surprised me the most is that making it felt therapeutic in a way. 
+Rebuilding my old room piece by piece made me look at that time differently, almost from the outside. When you're in it, you don't really see it,
+but recreating it made me notice things I didn't notice back then. I think that's what I liked most about this project. 
+It started as a walking sim, but it ended up being a way for me to process something too.
