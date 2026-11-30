@@ -1,0 +1,59 @@
+Prototype 04
+
+For this prototype I continued My Ana and made the second level, the kitchen. You get there by walking through the mirror in the bedroom.
+I kept thinking about the Backrooms movie again, especially the scene with the people eating, because it's not really scary on the surface but it 
+makes you uncomfortable. At first I thought about putting other people at the table, but it didn't feel right. 
+That kind of eating is something you do alone, when nobody is watching, so I wanted the kitchen to feel private. 
+I also kept thinking about mukbangs and how weird it is to watch someone eat through a screen, and how that connects to body dysmorphia 
+and the way you see yourself.
+
+The kitchen is built around a routine. The fridge only has diet soda, water, black coffee, egg whites and an Ozempic box.
+The pantry has rice cakes, zero calorie jello and teas. You can drink, eat a rice cake, make tea, sit down.
+While you do that your stomach rumbles and the screen gets a little dizzy, and when you stand up after sitting for a while you get a head rush. 
+There are sticky notes everywhere that change when you're not looking at them. They start subtle and get more direct as the level goes on.
+After a few things in the routine, the phone lights up. You look at it, you look at the menu, and the order is placed. 
+A few seconds later someone knocks, but when you open the door nobody is there, just the bags. Then the binge starts, 
+with a laptop playing a mukbang that eats with you, and after that you're left in the aftermath, too full, with junk food filling the fridge 
+and pantry. The way out is through the fridge, into a pink tunnel. Like the bedroom, I don't want to explain it too much. 
+I think the kitchen speaks for itself.
+
+The hardest part this time was making the food look real. My first version used basic Unity shapes, and everything looked like balls. 
+My fridge looked like it was full of pokéballs. So I moved to Blender and modelled the props there. 
+That fixed how they looked but created new problems. 
+Blender and Unity don't agree on which way is the front, so when I imported the models they were all facing backwards. 
+The sticky notes were showing their backs. I had to add a 180 degree rotation when placing them. The pivot problem from Prototype 03 came back too.
+The models had their origin in one spot, so scaling or rotating one part of a model moved it somewhere else, and I had to create pivots from the 
+actual size of each part instead.
+
+Colliders gave me trouble again. Some of my cylinder shaped objects ended up with capsule colliders, which basically turned them into spheres you 
+could roll off of, so I swapped them for box colliders. The fridge and pantry doors opened but didn't close, so I made them close on their own.
+The exit through the fridge didn't work at first either. You just couldn't walk through it. 
+I replaced it with a sequence that opens the fridge, slams it, makes the light around it grow, and then opens onto the tunnel.
+
+Picking things up took a lot of fixing. When you drink, the bottle is brought up to the camera, but the first version was too close and got cut off 
+by the edge of the screen, so I moved it further out. The caps also stayed on while you drank, so I made separate open versions of the bottles. 
+The food stayed in its packaging while you ate it, so I made versions with bite stages, so the rice cake actually gets smaller.
+The phone screen glowed way too bright because of the emission on the material, so I turned it down. 
+Then I found out you couldn't reach the phone while sitting, because the phone wasn't interactable until it buzzed. 
+I changed it so the phone unlocks after you've done at least three things in the routine, standing or sitting.
+
+For the dizziness and the hunger I used post processing, layering effects on top of each other. At first the head rush happened every time you stood
+up, and it got annoying fast, so now it only happens when you arrive and after you've been sitting for a long time. 
+During the binge there is a prompt that says to press E to stop, and it glitches into different versions of itself.
+The text was white and bright and you couldn't read it, so I put a black bar behind it, but that ruined the pink girly look, so I replaced it 
+with a pink outline and shadow on the text instead.
+
+The mukbang was the part I redid the most. My first version was flat pixel art frames on the laptop screen, and it looked like a head sitting on top 
+of a computer. It didn't look like she was eating or looking at you.
+So I built a whole little room hidden under the kitchen, with a 3D streamer at a table full of food, and a second camera filming her. 
+That camera renders to a render texture, and the render texture is what shows on the laptop screen, so it's a live feed.
+I turned post processing off on that camera so the kitchen's dizzy effects wouldn't show up in her room.
+Her arms are moved with a simple IK setup so her hand actually brings the burger to her mouth, and she bites when you bite.
+My first lighting in her room was so bright that her pink hoodie looked white, so I had to turn all the lights down. 
+At the end she stops, turns, leans into the camera and stares at you, and then the screen cuts to a view of you from behind.
+
+All the sounds were made from scratch, the stomach growls, the chewing, the knock, the breathing. I set the knock to come about three seconds 
+after you order, because it felt more wrong if it came that fast.
+
+Overall I'm really happy with this level. It was harder to make than the bedroom, partly because of the technical stuff, and partly because 
+it was closer to something I don't usually talk about. Building the routine object by object made me see how much of it was rules I made for myself. 
