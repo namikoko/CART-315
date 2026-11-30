@@ -1,0 +1,57 @@
+Prototype 01
+
+For this prototype I made a modified version of Pong in Unity, starting from the class template. 
+At first I didn't like any of the usual ideas like power ups or obstacles. What I kept coming back to was music, and specifically Piano Tiles. 
+I liked the idea that the song doesn't play by itself, you play it. So that became Piano Pong.
+
+Every time the ball hits a paddle it plays the next note of a famous piano song.
+If you keep the rally going the melody plays smoothly, and if you stop, the song stops. 
+If you miss, it plays a "wham," a bunch of random low notes at the same time, like slamming your hands on the keys. 
+Ode to Joy was the first song because it moves in small steps and still sounds right even if your timing isn't perfect. 
+Then I added Für Elise, Canon in D, Turkish March, In the Hall of the Mountain King, Minuet in G and Twinkle Twinkle. 
+They're all public domain, which matters since the game is going on GitHub.
+
+I thought about adding a time limit so people would try to play faster, but in Pong you don't control how fast the ball crosses the screen,
+so it would just feel unfair. Instead the ball gets a little faster with every hit, like Piano Tiles speeding up the longer you survive. 
+I also changed the score. A 1 to 0 Pong score didn't make sense anymore, so now it shows how much of the song you got through: a progress bar,
+a note counter, a percentage and three stars. You get three misses, and at game over it shows how far into the song you made it.
+The computer paddle on the right isn't really an opponent anymore.
+It's more like a duet partner that always sends the ball back so the song can keep going.
+
+I chose piano over other instruments because a piano note hits hard and fades on its own, so one note per hit sounds right. 
+Something like a violin or flute sounds best when notes are held and connected, so it would have sounded choppy.
+
+The technical part started badly. When I first pressed Play I got a plain blue screen. 
+The template has two scenes, SampleScene and Main, and Unity had opened SampleScene, which is empty except for a camera. 
+The actual game is in Main, so I had to open that one.
+
+Then the game was super slow. I tried raising the Speed on the Ball in the Inspector, but the Inspector was empty because I hadn't selected 
+anything in the Hierarchy. Once I clicked the Ball it still didn't help much. 
+I also found out that anything you change while the game is playing resets when you stop. 
+The real problem was the Ball script. It used AddForce once at the start, with a speed of 100 on a Rigidbody2D with a mass of 1, 
+so the ball got one small push and that was it. I replaced it with code that sets the Rigidbody2D's linearVelocity directly, 
+so speed is in units per second. The ball now starts at 7, goes up 0.35 with every paddle hit, and caps at 22. 
+I also made walls bounce the ball without losing speed, made the angle depend on where it hits the paddle, and stopped it from going almost straight 
+up and down.
+
+Editing the scripts was its own problem because Unity doesn't have a code editor built in. 
+I installed Visual Studio Code and set it as the External Script Editor in Unity's settings under External Tools.
+
+For sound I didn't have any audio files, so the piano is generated in code with a PianoSynth script.
+It turns note names like E4 into frequencies and builds each note out of a few harmonics with a sharp attack and a fade,
+so it sounds closer to a piano than a beep. Higher notes fade faster, like a real piano. The songs are stored as plain lists of notes,
+so adding a new one is just adding another line.
+
+I really wanted a song select screen in a Y2K music game style, with scrolling song cards, pink glossy buttons and a preview that plays 
+when you land on a song. I didn't get to build it for this prototype, so for now you pick a song with the number keys. 
+I did bring some pink into the score UI.
+
+Getting it into my CART-315 repo was more annoying than I expected. I pushed the project to its own repo from VS Code first,
+then realized it needed to be inside Prototype 01. Dragging files in through the GitHub website doesn't work for a Unity project because
+there are too many files. I ended up cloning both repos and copying the project over in Terminal.
+The .gitignore skips Unity's Library folder, since Unity rebuilds it on its own.
+
+Overall I'm happy with it. It's still Pong, but it feels completely different when you're the one keeping the song alive and the wham 
+hits when you miss. It made me pay attention to the ball in a different way.
+
+I left out the bathroom line because it's from your other project and doesn't fit Pong. I also kept the song select as something you planned but didn't build, since the code still uses number keys for picking songs.
