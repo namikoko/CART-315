@@ -8,3 +8,10 @@
 .vscode/
 *.csproj
 *.slnx
+
+**/Tools~/meshy_downloads/
+**/Tools~/*.blend
+**/Tools~/*.blend1
+**/Tools~/ana_views/*.glb
+**/Tools~/playtest/
+**/Tools~/_to_delete/

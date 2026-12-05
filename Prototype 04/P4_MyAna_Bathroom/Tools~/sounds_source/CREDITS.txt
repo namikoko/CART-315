@@ -1,0 +1,10 @@
+Sound effects for My Ana (bathroom), from Freesound.org. All CC0 (public domain, no attribution required).
+Cut and levelled with ffmpeg into Assets/PinkBackrooms/Audio/Bathroom.
+
+- Toilet Flushing, by lorenzgillner (freesound.org/s/274448)            -> flush_real.wav
+- Woman vomiting into toilet.wav, by LOVEBURD (freesound.org/s/343385)  -> sick_1.wav (part), sick_2.wav, sick_3.wav
+- Gagging / Vomit / Throwing up, by Breviceps (freesound.org/s/446001)  -> sick_1.wav (start)
+- Ghost Scream (jump scare) (freesound.org/s/469141)                    -> scare.wav
+- HorrorSting1.mp3 (freesound.org/s/513332)                             -> scare_sting.wav
+- Orchestral Suspense Loop 1 (freesound.org/s/387223)                   -> chase_loop.wav
+- spitpaste_1-2.aif, by wogelife (freesound.org/s/52157)                -> spit.wav
