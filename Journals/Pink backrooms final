@@ -1,0 +1,47 @@
+ Final
+
+For the final version of My Ana I made the last level, the bathroom, and then tied all three rooms together into one loop. You leave the kitchen through the fridge, and the game ends back in the bedroom where it started, so it never really ends.
+
+The bathroom is the part of the routine that comes after the binge. You turn on the shower so nobody hears, and you step on the scale. Then you kneel at the toilet. Every time you press, she throws up, and every time the game tells you it's not enough, so you do it again. On the last one it's blood. She collapses on the tiles, her heart races, and she has to crawl back up onto her knees and stand with a head rush. You flush, but the line stays in the bowl, so you have to scrub it, because nobody can know. You weigh yourself again and it's still not enough. Then you brush your teeth, spit, and there's a tooth in the sink. When you look up into the mirror, Ana is standing behind you.
+
+After the scare the lights die, the door bursts open and the screen says RUN. That's where the chase starts, and it goes backwards through the whole game. Ana chases you through the fridge tunnel into the kitchen. You can slam the fridge on her to buy a few seconds, but she breaks through it. From the kitchen you run into a long corridor that passes through everything: food falling on you with chewing all around, the Ozempic room, a hallway of screens playing affirmations, a hospital ward, and a morgue. In the ward the girls lying in the beds get up when you walk past them and start chasing you too. In the morgue you have to lift the sheets off the bodies. They're not her, not this one, and then the third one is you. It says RUN again and you make it to your own bedroom door.
+
+Back in the bedroom you shut the door and for a few seconds it's quiet. The affirmations and the laptop come back like nothing happened. Then she bursts in. The only way out is the mirror, the same one that took you into the Backrooms at the start, but this time it won't let you in, so you punch it. The glass breaks, and the reflection is you, wearing Ana. A flatline plays, and the last thing you see is yourself on a table in the morgue under a sheet, with a toe tag. Then you're back in your bed and it starts again.
+
+If Ana catches you, she grabs you, gets right up in your face and covers your eyes with her hands, and you're sent back to the start of the fridge tunnel. Every time she catches you, she starts closer behind you, and the hallway turns more into a hospital, with more girls in the beds. The more you get caught, the worse it gets.
+
+What worked
+
+The ending finally does what I wanted since Prototype 03. The idea was always that your reflection would turn out to be Ana, to show that she's dead, and that the loop would restart. Putting it in the bedroom mirror, the same mirror that started everything, made it feel like a full circle instead of just a scary last room.
+
+The chase is what made the three levels into one game. Before this they were separate rooms in separate projects. Now you go through all of them again in reverse, and every room you already played means something different when you're running through it.
+
+The bathroom reused the routine system from the kitchen, one task after another, so it was faster to build. I made the puddle spread in sync with each heave sound, and it gets darker each round, so it gets worse without me having to explain anything.
+
+The simple IK setup I made for the mukbang streamer came back here. I used it so Ana's hands actually come up over your eyes when she catches you, instead of just cutting to black.
+
+In the kitchen version, you moved slower after the binge. I kept that for the chase at first, but it made the chase feel unfair, so I replaced the slowdown with the dizzy screen effect. You still feel heavy, but you can still run.
+
+What didn't work
+
+The bathroom was supposed to loop on its own. You'd walk out the door and end up back in the same bathroom, the shower already running, someone knocking, the scale glitching more each time. All of that is still in the code, but the scare always starts the chase, so you never actually see the bathroom loop.
+
+My first ending was also in the bathroom. You'd smash the mirror there and see your own face. When I moved the ending to the bedroom, I never removed it, so it's still in the script but nothing triggers it.
+
+The last splash on the toilet was supposed to never come off, no matter how much you scrub. Right now the scrubbing clears all of them, so that detail is lost.
+
+In the bedroom, pressing E on the mirror can count twice, so sometimes you skip the part where it won't let you in and go straight to punching it.
+
+The fridge trap is buggy. If you close the fridge and open it again before she smashes through, Ana can get stuck frozen, or the next time she smashes through way too early.
+
+If one of the scenes isn't in the build settings, the game fades to black and just stays there. When Ana catches you, the restart only works if the kitchen scene can load, so a missing scene leaves you stuck on a black screen.
+
+The falling food in the corridor never gets deleted, so the longer you play, the more objects pile up.
+
+Overall
+
+This was the biggest version of the project. It went from one bedroom to a whole loop through the house, and now the game has an ending, even if the ending puts you back at the start.
+
+The loop is the point. It represents how, even after recovery, it's hard to stop the habits. Ana is something that really follows you. That's why she chases you back through every room you've already been in, and why she starts closer every time she catches you. I was so used to doing these things that I didn't realize I was risking my life. It was almost fatal. Some people I knew passed away. That's why there's a morgue, and why the body under the sheet is you. It's a reality that a lot of people ignore, and I didn't want to make it look softer than it is.
+
+The bathroom was the hardest level to sit with, because it's the part of the routine nobody sees. There are still bugs I need to fix, but the full loop works from start to finish, and it finally feels like one game instead of three rooms.
